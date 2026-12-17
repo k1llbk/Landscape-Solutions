@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Landscape Solutions | Equipment</title>
+    <title>Equipment | Landscape Solutions</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 
@@ -20,14 +20,14 @@
         <a href="index.html">HOME</a>
         <a href="services.html">SERVICES</a>
         <a href="projects.html">PROJECTS</a>
-        <a href="equipments.html" class="active">EQUIPMENTS</a>
+        <a href="equipments.html" class="active" aria-current="page">EQUIPMENTS</a>
         <a href="about.html">ABOUT</a>
         <a href="contact.html">CONTACT</a>
     </div>
 </nav>
 
 <!-- PAGE HERO -->
-<header class="page-hero">
+<header class="page-hero" style="background: linear-gradient(rgba(0,0,0,.62), rgba(0,0,0,.78)), url('images/equipment1.jpg') center/cover;">
     <h1>Our Equipment</h1>
     <p>
         Industry-standard machinery and tools to deliver professional landscaping
@@ -37,6 +37,8 @@
         Request Equipment Quote
     </a>
 </header>
+
+<main>
 
 <!-- EQUIPMENT OVERVIEW -->
 <section class="container editorial-section reveal">
@@ -94,7 +96,7 @@
     <div class="project-gallery">
 
         <div class="project-card" data-category="mower">
-            <img src="images/equipment1.jpg" alt="Riding mower" class="lightbox-image">
+            <img src="images/equipment1.jpg" alt="Riding mower with 48-inch cutting deck" class="lightbox-image">
             <div class="project-content">
                 <h3>Riding Mower — Model A</h3>
                 <p>
@@ -104,7 +106,7 @@
         </div>
 
         <div class="project-card" data-category="excavator">
-            <img src="images/equipment2.jpg" alt="Compact excavator" class="lightbox-image">
+            <img src="images/equipment2.jpg" alt="2.5-ton compact excavator" class="lightbox-image">
             <div class="project-content">
                 <h3>Compact Excavator — 2.5t</h3>
                 <p>
@@ -114,7 +116,7 @@
         </div>
 
         <div class="project-card" data-category="tractor">
-            <img src="images/equipment3.jpg" alt="Tractor with attachments" class="lightbox-image">
+            <img src="images/equipment3.jpg" alt="Tractor with loader and trailer attachments" class="lightbox-image">
             <div class="project-content">
                 <h3>Tractor &amp; Loader</h3>
                 <p>
@@ -124,7 +126,7 @@
         </div>
 
         <div class="project-card" data-category="irrigation">
-            <img src="images/equipment4.jpg" alt="Irrigation pump" class="lightbox-image">
+            <img src="images/equipment4.jpg" alt="Portable irrigation pump unit" class="lightbox-image">
             <div class="project-content">
                 <h3>Irrigation Pump Unit</h3>
                 <p>
@@ -152,14 +154,16 @@
     </div>
 </section>
 
+</main>
+
 <!-- LIGHTBOX -->
-<div id="lightbox">
-    <span id="closeLightbox">×</span>
-    <img id="lightboxImg" alt="Equipment preview">
+<div id="lightbox" role="dialog" aria-modal="true" aria-label="Equipment image preview">
+    <button type="button" id="closeLightbox" aria-label="Close image preview">×</button>
+    <img id="lightboxImg" alt="">
 </div>
 
 <!-- BACK TO TOP -->
-<button id="backToTop" aria-label="Back to top">↑</button>
+<button type="button" id="backToTop" aria-label="Back to top">↑</button>
 
 <!-- FOOTER -->
 <footer>
