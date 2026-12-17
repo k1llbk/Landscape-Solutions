@@ -1,315 +1,217 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Services | Landscape Solutions</title>
-
-<link rel="stylesheet" href="css/style.css">
-
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | Landscape Solutions</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
-<body>
+<body class="editorial-page">
 
-<nav class="navbar">
+<div id="progressBar"></div>
 
-    <div class="logo-container">
-
-        <img src="images/logo.png"
-             alt="Landscape Solutions Logo"
-             class="navbar-logo">
-
-        <a href="index.html" class="logo-text">
-            Landscape Solutions
-        </a>
-
+<!-- EDITORIAL STRIP -->
+<nav class="editorial-strip" aria-label="Primary navigation">
+    <div class="editorial-coords">24.6282° S, 25.9231° E — GABORONE</div>
+    <div class="editorial-subnav">
+        <a href="index.html">HOME</a>
+        <a href="services.html" class="active">SERVICES</a>
+        <a href="projects.html">PROJECTS</a>
+        <a href="equipments.html">EQUIPMENTS</a>
+        <a href="about.html">ABOUT</a>
+        <a href="contact.html">CONTACT</a>
     </div>
+</nav>
 
+<!-- PAGE HERO -->
+<header class="page-hero" style="background: linear-gradient(rgba(0,0,0,.62), rgba(0,0,0,.75)), url('images/services-banner.jpg'); background-size: cover; background-position: center;">
+    <h1>Our Services</h1>
+    <p>
+        Professional landscaping solutions designed to enhance the beauty, functionality and value of outdoor spaces.
+    </p>
+</header>
 
-    <ul class="nav-links">
+<!-- WHAT WE OFFER -->
+<section class="container editorial-section reveal">
 
-        <li><a href="index.html">Home</a></li>
+    <h2 class="section-title">
+        What We Offer
+    </h2>
 
-        <li><a href="services.html">Services</a></li>
+    <div class="services-grid">
 
-        <li><a href="projects.html">Projects</a></li>
+        <div class="service-card">
+            <img src="images/service1.jpg" alt="Landscape Design">
+            <div class="service-content">
+                <h3>Landscape Design</h3>
+                <p>
+                    Creative and functional landscape designs tailored to your property.
+                </p>
+                <ul>
+                    <li>Site Planning</li>
+                    <li>Plant Selection</li>
+                    <li>3D Landscape Concepts</li>
+                    <li>Garden Layout Design</li>
+                </ul>
+            </div>
+        </div>
 
-        <li><a href="about.html">About</a></li>
+        <div class="service-card">
+            <img src="images/service2.jpg" alt="Irrigation Systems">
+            <div class="service-content">
+                <h3>Irrigation Systems</h3>
+                <p>
+                    Efficient irrigation solutions designed to maximize water conservation.
+                </p>
+                <ul>
+                    <li>Sprinkler Systems</li>
+                    <li>Drip Irrigation</li>
+                    <li>System Maintenance</li>
+                    <li>Water Management</li>
+                </ul>
+            </div>
+        </div>
 
-        <li><a href="contact.html">Contact</a></li>
+        <div class="service-card">
+            <img src="images/service3.jpg" alt="Garden Maintenance">
+            <div class="service-content">
+                <h3>Garden Maintenance</h3>
+                <p>
+                    Keeping landscapes healthy, beautiful and professionally maintained.
+                </p>
+                <ul>
+                    <li>Lawn Care</li>
+                    <li>Pruning</li>
+                    <li>Weed Control</li>
+                    <li>Fertilization</li>
+                </ul>
+            </div>
+        </div>
 
-        <li><a href="equipments.html">Equipments</a></li>
+        <div class="service-card">
+            <img src="images/service4.jpg" alt="Commercial Landscaping">
+            <div class="service-content">
+                <h3>Commercial Landscaping</h3>
+                <p>
+                    Comprehensive landscaping services for commercial properties.
+                </p>
+                <ul>
+                    <li>Corporate Grounds</li>
+                    <li>Shopping Centres</li>
+                    <li>Business Parks</li>
+                    <li>Property Maintenance</li>
+                </ul>
+            </div>
+        </div>
 
-    </ul>
+        <div class="service-card">
+            <img src="images/service5.jpg" alt="Hardscaping">
+            <div class="service-content">
+                <h3>Hardscaping</h3>
+                <p>
+                    Enhancing outdoor spaces with durable and attractive structures.
+                </p>
+                <ul>
+                    <li>Paving</li>
+                    <li>Walkways</li>
+                    <li>Retaining Walls</li>
+                    <li>Outdoor Features</li>
+                </ul>
+            </div>
+        </div>
 
-
-    <div class="navbar-right">
-
-        <button id="darkModeToggle" class="btn">
-            🌙
-        </button>
-
-
-        <div class="hamburger" id="hamburger">
-
-            <span></span>
-
-            <span></span>
-
-            <span></span>
-
+        <div class="service-card">
+            <img src="images/service6.jpg" alt="Golf Course Maintenance">
+            <div class="service-content">
+                <h3>Golf Course Maintenance</h3>
+                <p>
+                    Professional turf management and grounds maintenance.
+                </p>
+                <ul>
+                    <li>Turf Care</li>
+                    <li>Fairway Maintenance</li>
+                    <li>Irrigation Systems</li>
+                    <li>Course Enhancements</li>
+                </ul>
+            </div>
         </div>
 
     </div>
 
+</section>
 
-</nav>
+<!-- OUR PROCESS -->
+<section class="container editorial-section reveal" style="padding-top: 20px;">
 
-<section class="page-hero" style="background: linear-gradient(rgba(0,0,0,.65), rgba(0,0,0,.65)), url('images/services-banner.jpg');">
+    <h2 class="section-title">
+        Our Process
+    </h2>
 
-<h1>Our Services</h1>
+    <div class="grid-4">
 
-<p>
-Professional landscaping solutions designed to enhance the beauty, functionality and value of outdoor spaces.
-</p>
+        <div class="service-card" style="text-align: center;">
+            <p class="editorial-eyebrow" style="font-weight: 700; letter-spacing: 0.14em;">01</p>
+            <h3>Consultation</h3>
+            <p>
+                Understanding your needs and project goals.
+            </p>
+        </div>
+
+        <div class="service-card" style="text-align: center;">
+            <p class="editorial-eyebrow" style="font-weight: 700; letter-spacing: 0.14em;">02</p>
+            <h3>Design</h3>
+            <p>
+                Creating customized landscaping solutions.
+            </p>
+        </div>
+
+        <div class="service-card" style="text-align: center;">
+            <p class="editorial-eyebrow" style="font-weight: 700; letter-spacing: 0.14em;">03</p>
+            <h3>Implementation</h3>
+            <p>
+                Professional installation and construction.
+            </p>
+        </div>
+
+        <div class="service-card" style="text-align: center;">
+            <p class="editorial-eyebrow" style="font-weight: 700; letter-spacing: 0.14em;">04</p>
+            <h3>Maintenance</h3>
+            <p>
+                Ensuring long-term beauty and performance.
+            </p>
+        </div>
+
+    </div>
 
 </section>
 
-<section class="container" style="padding:100px 0;">
-
-<h2 class="section-title">
-What We Offer
-</h2>
-
-<div class="services-grid">
-
-<div class="service-card">
-
-<img src="images/service1.jpg">
-
-<div class="service-content">
-
-<h3>Landscape Design</h3>
-
-<p>
-Creative and functional landscape designs tailored to your property.
-</p>
-
-<ul>
-<li>Site Planning</li>
-<li>Plant Selection</li>
-<li>3D Landscape Concepts</li>
-<li>Garden Layout Design</li>
-</ul>
-
-</div>
-
-</div>
-
-<div class="service-card">
-
-<img src="images/service2.jpg">
-
-<div class="service-content">
-
-<h3>Irrigation Systems</h3>
-
-<p>
-Efficient irrigation solutions designed to maximize water conservation.
-</p>
-
-<ul>
-<li>Sprinkler Systems</li>
-<li>Drip Irrigation</li>
-<li>System Maintenance</li>
-<li>Water Management</li>
-</ul>
-
-</div>
-
-</div>
-
-<div class="service-card">
-
-<img src="images/service3.jpg">
-
-<div class="service-content">
-
-<h3>Garden Maintenance</h3>
-
-<p>
-Keeping landscapes healthy, beautiful and professionally maintained.
-</p>
-
-<ul>
-<li>Lawn Care</li>
-<li>Pruning</li>
-<li>Weed Control</li>
-<li>Fertilization</li>
-</ul>
-
-</div>
-
-</div>
-
-<div class="service-card">
-
-<img src="images/service4.jpg">
-
-<div class="service-content">
-
-<h3>Commercial Landscaping</h3>
-
-<p>
-Comprehensive landscaping services for commercial properties.
-</p>
-
-<ul>
-<li>Corporate Grounds</li>
-<li>Shopping Centres</li>
-<li>Business Parks</li>
-<li>Property Maintenance</li>
-</ul>
-
-</div>
-
-</div>
-
-<div class="service-card">
-
-<img src="images/service5.jpg">
-
-<div class="service-content">
-
-<h3>Hardscaping</h3>
-
-<p>
-Enhancing outdoor spaces with durable and attractive structures.
-</p>
-
-<ul>
-<li>Paving</li>
-<li>Walkways</li>
-<li>Retaining Walls</li>
-<li>Outdoor Features</li>
-</ul>
-
-</div>
-
-</div>
-
-<div class="service-card">
-
-<img src="images/service6.jpg">
-
-<div class="service-content">
-
-<h3>Golf Course Maintenance</h3>
-
-<p>
-Professional turf management and grounds maintenance.
-</p>
-
-<ul>
-<li>Turf Care</li>
-<li>Fairway Maintenance</li>
-<li>Irrigation Systems</li>
-<li>Course Enhancements</li>
-</ul>
-
-</div>
-
-</div>
-
-</div>
-
+<!-- CTA -->
+<section class="editorial-statement reveal">
+    <div class="editorial-statement-inner">
+        <p class="editorial-eyebrow">—</p>
+        <h2>
+            Ready To Start<br>Your Project?
+        </h2>
+        <p class="editorial-lead">
+            Contact Landscape Solutions today for a professional consultation.
+        </p>
+        <a href="contact.html" class="editorial-outline-btn">
+            Request A Quote
+        </a>
+    </div>
 </section>
 
-<section class="container" style="padding:100px 0; background:white;">
+<!-- BACK TO TOP -->
+<button id="backToTop" aria-label="Back to top">↑</button>
 
-<h2 class="section-title">
-Our Process
-</h2>
-
-<div class="grid-4">
-
-<div style="text-align:center; padding:40px; background:#f8f8f8; border-radius:20px;">
-
-<div style="width:70px; height:70px; background:var(--primary); color:white; border-radius:50%; display:flex; justify-content:center; align-items:center; margin:auto; font-size:1.5rem; font-weight:bold; margin-bottom:20px;">1</div>
-
-<h3>Consultation</h3>
-
-<p>
-Understanding your needs and project goals.
-</p>
-
-</div>
-
-<div style="text-align:center; padding:40px; background:#f8f8f8; border-radius:20px;">
-
-<div style="width:70px; height:70px; background:var(--primary); color:white; border-radius:50%; display:flex; justify-content:center; align-items:center; margin:auto; font-size:1.5rem; font-weight:bold; margin-bottom:20px;">2</div>
-
-<h3>Design</h3>
-
-<p>
-Creating customized landscaping solutions.
-</p>
-
-</div>
-
-<div style="text-align:center; padding:40px; background:#f8f8f8; border-radius:20px;">
-
-<div style="width:70px; height:70px; background:var(--primary); color:white; border-radius:50%; display:flex; justify-content:center; align-items:center; margin:auto; font-size:1.5rem; font-weight:bold; margin-bottom:20px;">3</div>
-
-<h3>Implementation</h3>
-
-<p>
-Professional installation and construction.
-</p>
-
-</div>
-
-<div style="text-align:center; padding:40px; background:#f8f8f8; border-radius:20px;">
-
-<div style="width:70px; height:70px; background:var(--primary); color:white; border-radius:50%; display:flex; justify-content:center; align-items:center; margin:auto; font-size:1.5rem; font-weight:bold; margin-bottom:20px;">4</div>
-
-<h3>Maintenance</h3>
-
-<p>
-Ensuring long-term beauty and performance.
-</p>
-
-</div>
-
-</div>
-
-</section>
-
-<section class="cta">
-
-<h2>
-Ready To Start Your Project?
-</h2>
-
-<p>
-Contact Landscape Solutions today for a professional consultation.
-</p>
-
-<a href="contact.html" class="btn">
-Request A Quote
-</a>
-
-</section>
-
+<!-- FOOTER -->
 <footer>
-
-<h3>Landscape Solutions</h3>
-
-<p>
-Professional Landscaping & Irrigation Services
-</p>
-
+    <h3>Landscape Solutions</h3>
+    <p>
+        Professional Landscaping &amp; Irrigation Services — Gaborone, Botswana
+    </p>
 </footer>
 
 <script src="js/script.js"></script>
