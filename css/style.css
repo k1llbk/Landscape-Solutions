@@ -1315,3 +1315,85 @@ img{
         font-size:1.75rem;
     }
 }
+/* =====================================
+   COMPLETE DARK MODE VISIBILITY FIX
+===================================== */
+
+.dark-mode{
+    --primary:#4CAF50;
+    --primary-light:#66BB6A;
+    --secondary:#81C784;
+    --accent:#A5D6A7;
+    --dark:#ffffff;
+    --dark-secondary:#1e1e1e;
+    --light:#181818;
+    --gray:#121212;
+    --text:#f3f4f6;
+}
+
+body.dark-mode{
+    background:var(--gray);
+    color:var(--text);
+}
+
+.dark-mode .navbar.scrolled{
+    background:rgba(24, 24, 24, 0.94);
+    box-shadow:0 15px 35px rgba(0, 0, 0, 0.45);
+}
+
+.dark-mode .service-card,
+.dark-mode .project-card,
+.dark-mode .stat,
+.dark-mode .testimonial,
+.dark-mode .client-card,
+.dark-mode .featured-project,
+.dark-mode .stat-box{
+    background:var(--dark-secondary);
+    color:var(--text);
+    box-shadow:0 15px 35px rgba(0, 0, 0, 0.4);
+}
+
+.dark-mode .service-card h3,
+.dark-mode .project-content h3,
+.dark-mode .project-text h3,
+.dark-mode .stat h2,
+.dark-mode .stat-box h2,
+.dark-mode h2,
+.dark-mode .section-title{
+    color:var(--secondary);
+}
+
+.dark-mode .logo-text{
+    color:var(--secondary);
+}
+
+.dark-mode .logo-text:hover{
+    color:var(--accent);
+}
+
+.dark-mode input,
+.dark-mode textarea{
+    background:var(--dark-secondary);
+    color:var(--text);
+    border-color:#3a3a3a;
+}
+
+.dark-mode input::placeholder,
+.dark-mode textarea::placeholder{
+    color:#a3a3a3;
+}
+
+.dark-mode .spinner{
+    border-color:#333333;
+    border-top-color:var(--secondary);
+}
+
+@media (max-width: 768px){
+    .dark-mode .nav-links{
+        background:var(--dark-secondary);
+    }
+
+    .dark-mode .nav-links li{
+        border-bottom-color:#2c2c2c;
+    }
+}
