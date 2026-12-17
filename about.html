@@ -2,261 +2,174 @@
 <html lang="en">
 
 <head>
-
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>About Us | Landscape Solutions</title>
-
-<link rel="stylesheet" href="css/style.css">
-
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Landscape Solutions</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
-<body>
-<nav class="navbar">
+<body class="editorial-page">
 
-    <div class="logo-container">
+<div id="progressBar"></div>
 
-        <img src="images/logo.png"
-             alt="Landscape Solutions Logo"
-             class="navbar-logo">
-
-        <a href="index.html" class="logo-text">
-            Landscape Solutions
-        </a>
-
+<!-- EDITORIAL STRIP -->
+<nav class="editorial-strip" aria-label="Primary navigation">
+    <div class="editorial-coords">24.6282° S, 25.9231° E — GABORONE</div>
+    <div class="editorial-subnav">
+        <a href="index.html">HOME</a>
+        <a href="services.html">SERVICES</a>
+        <a href="projects.html">PROJECTS</a>
+        <a href="equipments.html">EQUIPMENTS</a>
+        <a href="about.html" class="active">ABOUT</a>
+        <a href="contact.html">CONTACT</a>
     </div>
-
-
-    <ul class="nav-links">
-
-        <li><a href="index.html">Home</a></li>
-
-        <li><a href="services.html">Services</a></li>
-
-        <li><a href="projects.html">Projects</a></li>
-
-        <li><a href="about.html">About</a></li>
-
-        <li><a href="contact.html">Contact</a></li>
-
-        <li><a href="equipments.html">Equipments</a></li>
-
-    </ul>
-
-
-    <div class="navbar-right">
-
-        <button id="darkModeToggle" class="btn">
-            🌙
-        </button>
-
-
-        <div class="hamburger" id="hamburger">
-
-            <span></span>
-
-            <span></span>
-
-            <span></span>
-
-        </div>
-
-    </div>
-
-
 </nav>
 
-<section class="page-hero" style="background: linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.6)), url('images/about-banner.jpg'); margin-top:60px;">
+<!-- PAGE HERO -->
+<header class="page-hero" style="background: linear-gradient(rgba(0,0,0,.62), rgba(0,0,0,.75)), url('images/about-banner.jpg'); background-size: cover; background-position: center;">
+    <h1>About Landscape Solutions</h1>
+    <p>
+        Transforming Outdoor Spaces Across Botswana
+    </p>
+</header>
 
-<h1>About Landscape Solutions</h1>
+<!-- WHO WE ARE -->
+<section class="container editorial-section">
+    <div class="grid-2" style="align-items: center; gap: 48px;">
+        <div>
+            <img src="images/about-banner.jpg"
+                 alt="Landscape Solutions"
+                 style="width: 100%; border-radius: 12px; border: 1px solid rgba(232, 226, 218, 0.16);">
+        </div>
 
-<p>
-Transforming Outdoor Spaces Across Botswana
-</p>
-
+        <div>
+            <h2>Who We Are</h2>
+            <p>
+                Landscape Solutions is a professional landscaping company dedicated to creating beautiful, functional and sustainable outdoor environments for residential, commercial and public spaces throughout Botswana.
+            </p>
+            <p style="margin-top: 14px;">
+                Our expertise includes landscape design, irrigation systems, garden installation, turf management, hardscaping, grounds maintenance and large-scale landscaping developments.
+            </p>
+            <p style="margin-top: 14px;">
+                We are passionate about transforming outdoor spaces into environments that enhance property value, improve aesthetics and provide long-term environmental benefits.
+            </p>
+        </div>
+    </div>
 </section>
 
-<section class="container" style="padding:100px 0;">
+<!-- MISSION & VISION -->
+<section class="container editorial-section" style="padding-top: 20px;">
+    <div class="grid-2">
+        <div class="service-card">
+            <h2>Our Mission</h2>
+            <p>
+                To deliver innovative landscaping solutions that exceed client expectations through professionalism, quality workmanship and sustainable practices.
+            </p>
+        </div>
 
-<div style="display:grid; grid-template-columns:1fr 1fr; gap:60px; align-items:center;">
-
-<div>
-
-<img src="images/about-banner.jpg" alt="Landscape Solutions" style="width:100%; border-radius:20px; box-shadow:var(--shadow);">
-
-</div>
-
-<div>
-
-<h2>Who We Are</h2>
-
-<p>
-
-Landscape Solutions is a professional landscaping company dedicated to creating beautiful, functional and sustainable outdoor environments for residential, commercial and public spaces throughout Botswana.
-
-</p>
-
-<p>
-
-Our expertise includes landscape design, irrigation systems, garden installation, turf management, hardscaping, grounds maintenance and large-scale landscaping developments.
-
-</p>
-
-<p>
-
-We are passionate about transforming outdoor spaces into environments that enhance property value, improve aesthetics and provide long-term environmental benefits.
-
-</p>
-
-</div>
-
-</div>
-
+        <div class="service-card">
+            <h2>Our Vision</h2>
+            <p>
+                To become Botswana's leading landscaping company recognized for excellence, creativity and environmental responsibility.
+            </p>
+        </div>
+    </div>
 </section>
 
-<section style="padding:80px 0; display:grid; grid-template-columns:repeat(auto-fit,minmax(350px,1fr)); gap:30px;">
+<!-- CORE VALUES -->
+<section class="container editorial-section" style="padding-top: 20px;">
+    <h2 class="section-title">Our Core Values</h2>
 
-<div style="background:white; padding:40px; border-radius:20px; box-shadow:var(--shadow); transition:.4s;">
+    <div class="grid-4">
+        <div class="service-card">
+            <h3>Excellence</h3>
+            <p>
+                We strive for the highest standards in every project.
+            </p>
+        </div>
 
-<h2>Our Mission</h2>
+        <div class="service-card">
+            <h3>Innovation</h3>
+            <p>
+                We embrace modern landscaping techniques and technology.
+            </p>
+        </div>
 
-<p>
+        <div class="service-card">
+            <h3>Sustainability</h3>
+            <p>
+                We promote environmentally responsible landscaping solutions.
+            </p>
+        </div>
 
-To deliver innovative landscaping solutions that exceed client expectations through professionalism, quality workmanship and sustainable practices.
-
-</p>
-
-</div>
-
-<div style="background:white; padding:40px; border-radius:20px; box-shadow:var(--shadow); transition:.4s;">
-
-<h2>Our Vision</h2>
-
-<p>
-
-To become Botswana's leading landscaping company recognized for excellence, creativity and environmental responsibility.
-
-</p>
-
-</div>
-
+        <div class="service-card">
+            <h3>Integrity</h3>
+            <p>
+                We build trust through honesty and professionalism.
+            </p>
+        </div>
+    </div>
 </section>
 
-<section style="padding:100px 0; text-align:center;">
+<!-- WHY CHOOSE US -->
+<section class="container editorial-section" style="padding-top: 20px;">
+    <h2 class="section-title">Why Choose Us?</h2>
 
-<h2 class="section-title">Our Core Values</h2>
+    <div class="grid-3">
+        <div class="service-card">
+            <p style="color: #e8e2da; font-weight: 500;">✓ Experienced Landscaping Professionals</p>
+        </div>
 
-<div class="grid-4">
+        <div class="service-card">
+            <p style="color: #e8e2da; font-weight: 500;">✓ Commercial &amp; Residential Expertise</p>
+        </div>
 
-<div style="background:white; padding:30px; border-radius:20px; box-shadow:var(--shadow); transition:.4s;">
+        <div class="service-card">
+            <p style="color: #e8e2da; font-weight: 500;">✓ Advanced Irrigation Solutions</p>
+        </div>
 
-<h3 style="color:var(--primary); margin-bottom:10px;">Excellence</h3>
+        <div class="service-card">
+            <p style="color: #e8e2da; font-weight: 500;">✓ Customized Landscape Designs</p>
+        </div>
 
-<p>
-We strive for the highest standards in every project.
-</p>
+        <div class="service-card">
+            <p style="color: #e8e2da; font-weight: 500;">✓ Reliable Project Delivery</p>
+        </div>
 
-</div>
-
-<div style="background:white; padding:30px; border-radius:20px; box-shadow:var(--shadow); transition:.4s;">
-
-<h3 style="color:var(--primary); margin-bottom:10px;">Innovation</h3>
-
-<p>
-We embrace modern landscaping techniques and technology.
-</p>
-
-</div>
-
-<div style="background:white; padding:30px; border-radius:20px; box-shadow:var(--shadow); transition:.4s;">
-
-<h3 style="color:var(--primary); margin-bottom:10px;">Sustainability</h3>
-
-<p>
-We promote environmentally responsible landscaping solutions.
-</p>
-
-</div>
-
-<div style="background:white; padding:30px; border-radius:20px; box-shadow:var(--shadow); transition:.4s;">
-
-<h3 style="color:var(--primary); margin-bottom:10px;">Integrity</h3>
-
-<p>
-We build trust through honesty and professionalism.
-</p>
-
-</div>
-
-</div>
-
+        <div class="service-card">
+            <p style="color: #e8e2da; font-weight: 500;">✓ Long-Term Maintenance Support</p>
+        </div>
+    </div>
 </section>
 
-<section style="padding:100px 0; background:white;">
-
-<h2 class="section-title">Why Choose Us?</h2>
-
-<div class="grid-4">
-
-<div style="padding:25px; background:#f5f5f5; border-radius:15px; font-weight:500;">
-✓ Experienced Landscaping Professionals
-</div>
-
-<div style="padding:25px; background:#f5f5f5; border-radius:15px; font-weight:500;">
-✓ Commercial & Residential Expertise
-</div>
-
-<div style="padding:25px; background:#f5f5f5; border-radius:15px; font-weight:500;">
-✓ Advanced Irrigation Solutions
-</div>
-
-<div style="padding:25px; background:#f5f5f5; border-radius:15px; font-weight:500;">
-✓ Customized Landscape Designs
-</div>
-
-<div style="padding:25px; background:#f5f5f5; border-radius:15px; font-weight:500;">
-✓ Reliable Project Delivery
-</div>
-
-<div style="padding:25px; background:#f5f5f5; border-radius:15px; font-weight:500;">
-✓ Long-Term Maintenance Support
-</div>
-
-</div>
-
+<!-- CTA -->
+<section class="editorial-statement">
+    <div class="editorial-statement-inner">
+        <p class="editorial-eyebrow">—</p>
+        <h2>
+            Ready To Transform<br>Your Outdoor Space?
+        </h2>
+        <p class="editorial-lead">
+            Contact Landscape Solutions today for a professional consultation.
+        </p>
+        <a href="contact.html" class="editorial-outline-btn">
+            Request A Quote
+        </a>
+    </div>
 </section>
 
-<section class="cta">
-
-<h2>
-Ready To Transform Your Outdoor Space?
-</h2>
-
-<p>
-Contact Landscape Solutions today for a professional consultation.
-</p>
-
-<a href="contact.html" class="btn">
-
-Request A Quote
-
-</a>
-
-</section>
+<button id="backToTop" aria-label="Back to top">
+    ↑
+</button>
 
 <footer>
-
-<h3>Landscape Solutions</h3>
-
-<p>
-Professional Landscaping & Irrigation Services
-</p>
-
+    <h3>Landscape Solutions</h3>
+    <p>
+        Professional Landscaping &amp; Irrigation Services — Gaborone, Botswana
+    </p>
 </footer>
 
 <script src="js/script.js"></script>
 
 </body>
-
 </html>
