@@ -4,11 +4,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Landscape Solutions | Transforming Outdoor Spaces</title>
+    <title>Landscape Solutions | Gaborone, Botswana</title>
+
+    <!-- Swiper 8.4.7 CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/swiper@8/swiper-bundle.min.css">
+    <!-- Main Stylesheet -->
     <link rel="stylesheet" href="css/style.css">
 </head>
 
-<body>
+<body class="editorial-page">
 
 <!-- SCROLL PROGRESS BAR -->
 <div id="progressBar"></div>
@@ -48,13 +52,13 @@
 </nav>
 
 <!-- EDITORIAL HERO -->
-<section class="hero editorial-hero">
+<header class="hero editorial-hero">
     <div class="editorial-hero-inner">
         <h1 class="editorial-display">
             Landscape
         </h1>
     </div>
-</section>
+</header>
 
 <!-- COORDINATES & QUICK NAV STRIP -->
 <div class="editorial-strip">
@@ -87,32 +91,34 @@
 </section>
 
 <!-- STATS -->
-<section class="stats container reveal">
+<section class="container reveal">
+    <div class="stats">
 
-    <div class="stat">
-        <h2 class="counter" data-target="300">0</h2>
-        <p>Projects Completed</p>
+        <div class="stat">
+            <h2 class="counter" data-target="300">0</h2>
+            <p>Projects Completed</p>
+        </div>
+
+        <div class="stat">
+            <h2 class="counter" data-target="26">0</h2>
+            <p>Years Experience</p>
+        </div>
+
+        <div class="stat">
+            <h2 class="counter" data-target="150">0</h2>
+            <p>Happy Clients</p>
+        </div>
+
+        <div class="stat">
+            <h2 class="counter" data-target="99.5">0</h2>
+            <p>Client Satisfaction %</p>
+        </div>
+
     </div>
-
-    <div class="stat">
-        <h2 class="counter" data-target="26">0</h2>
-        <p>Years Experience</p>
-    </div>
-
-    <div class="stat">
-        <h2 class="counter" data-target="150">0</h2>
-        <p>Happy Clients</p>
-    </div>
-
-    <div class="stat">
-        <h2 class="counter" data-target="99.5">0</h2>
-        <p>Client Satisfaction %</p>
-    </div>
-
 </section>
 
 <!-- SERVICES -->
-<section id="services" class="container reveal" style="padding:100px 0;">
+<section id="services" class="container reveal editorial-section">
 
     <h2 class="section-title">
         Our Services
@@ -122,7 +128,7 @@
 
         <div class="service-card">
             <h3>Landscape Design</h3>
-            <p>Custom outdoor planning and design.</p>
+            <p>Custom outdoor planning and architectural design.</p>
         </div>
 
         <div class="service-card">
@@ -132,63 +138,75 @@
 
         <div class="service-card">
             <h3>Garden Maintenance</h3>
-            <p>Professional maintenance programs.</p>
+            <p>Professional year-round maintenance programs.</p>
         </div>
 
         <div class="service-card">
             <h3>Golf Course Maintenance</h3>
-            <p>Turf and grounds management services.</p>
+            <p>Precision turf and grounds management services.</p>
         </div>
 
     </div>
 
 </section>
 
-<!-- PROJECTS -->
-<section id="projects" class="container reveal" style="padding-bottom:100px;">
+<!-- FEATURED PROJECTS (SWIPER CAROUSEL) -->
+<section id="projects" class="container reveal editorial-section">
 
     <h2 class="section-title">
         Featured Projects
     </h2>
 
-    <div class="project-gallery">
+    <div class="swiper ls-swiper">
+        <div class="swiper-wrapper">
 
-        <div class="project-card" data-category="residential">
-            <img src="images/project1.jpg"
-                 alt="Residential Landscape Upgrade"
-                 class="lightbox-image">
-            <div class="project-content">
-                <h3>Residential Landscape Upgrade</h3>
-                <p>Premium residential landscaping project in Gaborone.</p>
+            <div class="swiper-slide">
+                <div class="project-card" data-category="residential">
+                    <img src="images/project1.jpg"
+                         alt="Residential Landscape Upgrade"
+                         class="lightbox-image">
+                    <div class="project-content">
+                        <h3>Residential Landscape Upgrade</h3>
+                        <p>Premium residential landscaping project in Gaborone.</p>
+                    </div>
+                </div>
             </div>
+
+            <div class="swiper-slide">
+                <div class="project-card" data-category="commercial">
+                    <img src="images/project2.jpg"
+                         alt="Corporate Grounds Enhancement"
+                         class="lightbox-image">
+                    <div class="project-content">
+                        <h3>Corporate Grounds Enhancement</h3>
+                        <p>Commercial landscaping and maintenance project.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="swiper-slide">
+                <div class="project-card" data-category="golf">
+                    <img src="images/project3.jpg"
+                         alt="Golf Course Management"
+                         class="lightbox-image">
+                    <div class="project-content">
+                        <h3>Golf Course Management</h3>
+                        <p>Turf maintenance and irrigation optimization.</p>
+                    </div>
+                </div>
+            </div>
+
         </div>
 
-        <div class="project-card" data-category="commercial">
-            <img src="images/project2.jpg"
-                 alt="Corporate Grounds Enhancement"
-                 class="lightbox-image">
-            <div class="project-content">
-                <h3>Corporate Grounds Enhancement</h3>
-                <p>Commercial landscaping and maintenance project.</p>
-            </div>
-        </div>
-
-        <div class="project-card" data-category="golf">
-            <img src="images/project3.jpg"
-                 alt="Golf Course Management"
-                 class="lightbox-image">
-            <div class="project-content">
-                <h3>Golf Course Management</h3>
-                <p>Turf maintenance and irrigation optimization.</p>
-            </div>
-        </div>
-
+        <div class="swiper-button-prev"></div>
+        <div class="swiper-button-next"></div>
+        <div class="swiper-pagination"></div>
     </div>
 
 </section>
 
 <!-- TESTIMONIALS -->
-<section class="container reveal" style="padding-bottom:100px;">
+<section class="container reveal editorial-section">
 
     <h2 class="section-title">
         Client Testimonials
@@ -212,33 +230,9 @@
 </section>
 
 <!-- LIGHTBOX -->
-<div id="lightbox"
-     style="display:none;
-            position:fixed;
-            top:0;
-            left:0;
-            width:100%;
-            height:100%;
-            background:rgba(0,0,0,.9);
-            justify-content:center;
-            align-items:center;
-            z-index:9999;">
-
-    <span id="closeLightbox"
-          style="position:absolute;
-                 top:30px;
-                 right:40px;
-                 font-size:40px;
-                 color:white;
-                 cursor:pointer;">
-        ×
-    </span>
-
-    <img id="lightboxImg"
-         style="max-width:90%;
-                max-height:90%;"
-         alt="Project preview">
-
+<div id="lightbox">
+    <span id="closeLightbox">×</span>
+    <img id="lightboxImg" alt="Project preview">
 </div>
 
 <!-- BACK TO TOP -->
@@ -247,17 +241,37 @@
 </button>
 
 <!-- FOOTER -->
-<footer style="text-align:center;padding:50px;">
-
+<footer>
     <h3>Landscape Solutions</h3>
-
-    <p>
-        Professional Landscaping &amp; Irrigation Services
-    </p>
-
+    <p>Professional Landscaping &amp; Irrigation Services — Gaborone, Botswana</p>
 </footer>
 
 <script src="js/script.js"></script>
+<script src="https://unpkg.com/swiper@8/swiper-bundle.min.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+    if (typeof Swiper !== "undefined" && document.querySelector(".ls-swiper")) {
+        new Swiper(".ls-swiper", {
+            slidesPerView: 1,
+            spaceBetween: 24,
+            loop: true,
+            grabCursor: true,
+            pagination: {
+                el: ".swiper-pagination",
+                clickable: true
+            },
+            navigation: {
+                nextEl: ".swiper-button-next",
+                prevEl: ".swiper-button-prev"
+            },
+            breakpoints: {
+                768: { slidesPerView: 2 },
+                1024: { slidesPerView: 3 }
+            }
+        });
+    }
+});
+</script>
 
 </body>
 </html>
