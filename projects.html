@@ -4,185 +4,111 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Projects | Landscape Solutions</title>
-
     <link rel="stylesheet" href="css/style.css">
 </head>
 
-<body>
+<body class="editorial-page">
 
 <!-- SCROLL PROGRESS BAR -->
 <div id="progressBar"></div>
 
-<!-- NAVBAR -->
-<nav class="navbar">
-
-    <div class="logo-container">
-
-        <img src="images/logo.png"
-             alt="Landscape Solutions Logo"
-             class="navbar-logo">
-
-        <a href="index.html" class="logo-text">
-            Landscape Solutions
-        </a>
-
+<!-- EDITORIAL STRIP -->
+<nav class="editorial-strip" aria-label="Primary navigation">
+    <div class="editorial-coords">24.6282° S, 25.9231° E — GABORONE</div>
+    <div class="editorial-subnav">
+        <a href="index.html">HOME</a>
+        <a href="services.html">SERVICES</a>
+        <a href="projects.html" class="active">PROJECTS</a>
+        <a href="equipments.html">EQUIPMENTS</a>
+        <a href="about.html">ABOUT</a>
+        <a href="contact.html">CONTACT</a>
     </div>
-
-    <ul class="nav-links">
-
-        <li><a href="index.html">Home</a></li>
-
-        <li><a href="services.html">Services</a></li>
-
-        <li><a href="projects.html">Projects</a></li>
-
-        <li><a href="about.html">About</a></li>
-
-        <li><a href="contact.html">Contact</a></li>
-
-        <li><a href="equipments.html">Equipments</a></li>
-
-    </ul>
-
-    <div class="navbar-right">
-
-        <button id="darkModeToggle" class="btn" aria-label="Toggle dark mode">
-            🌙
-        </button>
-
-        <div class="hamburger" id="hamburger" aria-label="Toggle menu">
-
-            <span></span>
-
-            <span></span>
-
-            <span></span>
-
-        </div>
-
-    </div>
-
 </nav>
 
-<!-- HERO -->
-<section class="page-hero projects-hero">
-
+<!-- PAGE HERO -->
+<header class="page-hero projects-hero">
     <div class="hero-content reveal">
-
         <h1>
             Our Projects
         </h1>
-
         <p>
             Delivering landscaping excellence for some of Botswana's
             leading institutions and organizations.
         </p>
-
-        <a href="contact.html" class="btn">
+        <a href="contact.html" class="editorial-outline-btn" style="margin-top: 24px;">
             Request A Quote
         </a>
-
     </div>
-
-</section>
+</header>
 
 <!-- FEATURED PROJECTS -->
-<section class="container reveal" style="padding:100px 0;">
+<section class="container reveal editorial-section">
 
-    <h2 style="text-align:center;">
+    <h2 class="section-title">
         Featured Projects
     </h2>
 
     <div class="project-gallery">
 
-        <div class="project-card"
-             data-category="commercial">
-
+        <div class="project-card" data-category="commercial">
             <img src="images/project1.jpg"
                  alt="Debswana Landscape Enhancement"
                  class="lightbox-image">
-
             <div class="project-content">
-
                 <h3>
                     Debswana Landscape Enhancement
                 </h3>
-
                 <p>
                     Landscaping, irrigation maintenance and environmental
                     beautification for major operations.
                 </p>
-
             </div>
-
         </div>
 
-        <div class="project-card"
-             data-category="institutional">
-
+        <div class="project-card" data-category="institutional">
             <img src="images/project2.jpg"
                  alt="University of Botswana Grounds"
                  class="lightbox-image">
-
             <div class="project-content">
-
                 <h3>
                     University of Botswana Grounds
                 </h3>
-
                 <p>
                     Campus lawn care, tree maintenance and grounds
                     management across key facilities.
                 </p>
-
             </div>
-
         </div>
 
-        <div class="project-card"
-             data-category="sports">
-
+        <div class="project-card" data-category="sports">
             <img src="images/project3.jpg"
                  alt="Sports & Golf Turf Management"
                  class="lightbox-image">
-
             <div class="project-content">
-
                 <h3>
                     Sports &amp; Golf Turf Management
                 </h3>
-
                 <p>
                     Turf care and irrigation support for stadiums and
                     golf facilities.
                 </p>
-
             </div>
-
         </div>
 
-        <div class="project-card"
-             data-category="sports">
-
+        <div class="project-card" data-category="sports">
             <img src="images/bnsc.jpg"
                  alt="Botswana National Sport Commission"
                  class="lightbox-image">
-
             <div class="project-content">
-
                 <h3>
                     Botswana National Sport Commission
                 </h3>
-
                 <p>
                     Sports facility grounds care and turf maintenance
                     for high-use venues.
                 </p>
-
             </div>
-
         </div>
 
     </div>
@@ -190,9 +116,9 @@
 </section>
 
 <!-- CLIENTS -->
-<section class="container reveal" style="padding-bottom:100px;">
+<section class="container reveal editorial-section" style="padding-top: 20px;">
 
-    <h2 style="text-align:center;">
+    <h2 class="section-title">
         Trusted By Leading Organizations
     </h2>
 
@@ -263,104 +189,47 @@
 </section>
 
 <!-- STATS -->
-<section class="stats container reveal" style="padding-bottom:100px;">
+<section class="stats container reveal" style="padding-bottom: 90px;">
 
     <div class="stat">
-
-        <h2 class="counter" data-target="250">
-            0
-        </h2>
-
-        <p>
-            Projects Completed
-        </p>
-
+        <h2 class="counter" data-target="250">0</h2>
+        <p>Projects Completed</p>
     </div>
 
     <div class="stat">
-
-        <h2 class="counter" data-target="200">
-            0
-        </h2>
-
-        <p>
-            Satisfied Clients
-        </p>
-
+        <h2 class="counter" data-target="200">0</h2>
+        <p>Satisfied Clients</p>
     </div>
 
     <div class="stat">
-
-        <h2 class="counter" data-target="25">
-            0
-        </h2>
-
-        <p>
-            Years Experience
-        </p>
-
+        <h2 class="counter" data-target="25">0</h2>
+        <p>Years Experience</p>
     </div>
 
     <div class="stat">
-
-        <h2 class="counter" data-target="100">
-            0
-        </h2>
-
-        <p>
-            Commitment To Quality %
-        </p>
-
+        <h2 class="counter" data-target="100">0</h2>
+        <p>Commitment To Quality %</p>
     </div>
 
 </section>
 
 <!-- LIGHTBOX -->
-<div id="lightbox"
-     style="display:none;
-            position:fixed;
-            top:0;
-            left:0;
-            width:100%;
-            height:100%;
-            background:rgba(0,0,0,.9);
-            justify-content:center;
-            align-items:center;
-            z-index:9999;">
-
-    <span id="closeLightbox"
-          style="position:absolute;
-                 top:30px;
-                 right:40px;
-                 font-size:40px;
-                 color:white;
-                 cursor:pointer;">
-
-        ×
-
-    </span>
-
-    <img id="lightboxImg"
-         style="max-width:90%;
-                max-height:90%;">
-
+<div id="lightbox">
+    <span id="closeLightbox">×</span>
+    <img id="lightboxImg" alt="Project preview">
 </div>
 
 <!-- BACK TO TOP -->
-<button id="backToTop">
+<button id="backToTop" aria-label="Back to top">
     ↑
 </button>
 
 <!-- FOOTER -->
-<footer style="text-align:center;padding:50px;">
-
+<footer>
     <h3>Landscape Solutions</h3>
-
     <p>
-        Professional Landscaping &amp;
-        Irrigation Services
+        Professional Landscaping &amp; Irrigation Services — Gaborone, Botswana
     </p>
-
 </footer>
 
 <script src="js/script.js"></script>
