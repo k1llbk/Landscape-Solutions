@@ -1,445 +1,149 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Projects | Landscape Solutions</title>
-
-<link rel="stylesheet" href="css/style.css">
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Landscape Solutions</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
-
-
 <body>
 
-
-<!-- NAVBAR -->
-
-<nav class="navbar">
-
-
+  <!-- NAVBAR -->
+  <nav class="navbar">
     <div class="logo-container">
-
-        <img src="images/logo.png"
-             alt="Landscape Solutions Logo"
-             class="navbar-logo">
-
-        <a href="index.html" class="logo-text">
-            Landscape Solutions
-        </a>
-
+      <img src="images/logo.png" alt="Landscape Solutions Logo" class="navbar-logo">
+      <a href="index.html" class="logo-text">Landscape Solutions</a>
     </div>
-
-
 
     <ul class="nav-links">
-
-        <li><a href="index.html">Home</a></li>
-
-        <li><a href="services.html">Services</a></li>
-
-        <li><a href="projects.html">Projects</a></li>
-
-        <li><a href="about.html">About</a></li>
-
-        <li><a href="contact.html">Contact</a></li>
-
-        <li><a href="equipments.html">Equipments</a></li>
-
+      <li><a href="index.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="projects.html" class="active">Projects</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="equipments.html">Equipment</a></li>
     </ul>
 
-
-
     <div class="navbar-right">
+      <button id="darkModeToggle" class="btn" aria-label="Toggle dark mode">🌙</button>
+      <div class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
 
+  <!-- HERO -->
+  <section class="page-hero projects-hero">
+    <h1>Our Projects</h1>
+    <p>Delivering landscaping excellence for some of Botswana's leading institutions and organizations.</p>
+  </section>
 
-        <button id="darkModeToggle" class="btn">
-            🌙
-        </button>
+  <!-- CLIENTS -->
+  <section class="container projects-section">
+    <h2 class="section-title">Trusted By Leading Organizations</h2>
 
+    <div class="grid-4 clients-grid">
+      <div class="client-card">Debswana</div>
+      <div class="client-card">Orapa Stadium</div>
+      <div class="client-card">University of Botswana</div>
+      <div class="client-card">PPADB</div>
+      <div class="client-card">Botswana National Sport Commission</div>
+      <div class="client-card">Itani Chilume National Stadium</div>
+      <div class="client-card">Jwaneng Golf Course</div>
+      <div class="client-card">Moshupa National Stadium</div>
+      <div class="client-card">University of Botswana Stadium</div>
+      <div class="client-card">Botswana Accountancy College</div>
+      <div class="client-card">Botswana Examinations Council</div>
+      <div class="client-card">Police College</div>
+    </div>
+  </section>
 
-        <div class="hamburger" id="hamburger">
+  <!-- FEATURED PROJECTS -->
+  <section class="container projects-section">
+    <h2 class="section-title">Featured Projects</h2>
 
-            <span></span>
-            <span></span>
-            <span></span>
-
-        </div>
-
-
+    <div class="featured-project">
+      <img src="images/project1.jpg" alt="Debswana Landscape Project">
+      <div class="project-text">
+        <h3>Debswana Landscape Enhancement</h3>
+        <p>Comprehensive landscaping, irrigation maintenance, and environmental beautification services delivered to support one of Botswana's major mining operations.</p>
+        <ul>
+          <li>Landscape Maintenance</li>
+          <li>Irrigation Systems</li>
+          <li>Turf Management</li>
+          <li>Environmental Beautification</li>
+        </ul>
+      </div>
     </div>
 
-
-</nav>
-
-
-
-
-<!-- HERO -->
-
-<section class="page-hero projects-hero">
-
-    <h1>
-        Our Projects
-    </h1>
-
-    <p>
-        Delivering landscaping excellence for some of Botswana's leading institutions and organizations.
-    </p>
-
-</section>
-
-
-
-
-<!-- CLIENTS -->
-
-<section class="container projects-section">
-
-
-<h2 class="section-title">
-Trusted By Leading Organizations
-</h2>
-
-
-
-<div class="grid-4 clients-grid">
-
-
-<div class="client-card">
-Debswana
-</div>
-
-
-<div class="client-card">
-Orapa Stadium
-</div>
-
-
-<div class="client-card">
-University of Botswana
-</div>
-
-
-<div class="client-card">
-PPADB
-</div>
-
-
-<div class="client-card">
-Botswana National Sport Commission
-</div>
-
-
-<div class="client-card">
-Itani Chilume National Stadium
-</div>
-
-
-<div class="client-card">
-Jwaneng Golf Course
-</div>
-
-
-<div class="client-card">
-Moshupa National Stadium
-</div>
-
-
-<div class="client-card">
-University Of Botswana Stadium
-</div>
-
-
-<div class="client-card">
-Botswana Accountancy College
-</div>
-
-
-<div class="client-card">
-Botswana Examinations Council
-</div>
-
-
-<div class="client-card">
-Police College
-</div>
-
-
-</div>
-
-
-</section>
-
-
-
-
-
-<!-- FEATURED PROJECTS -->
-
-<section class="container projects-section">
-
-
-<h2 class="section-title">
-Featured Projects
-</h2>
-
-
-
-<div class="featured-project">
-
-
-<img src="images/debswana.jpg"
-alt="Debswana Landscape Project">
-
-
-
-<div class="project-text">
-
-<h3>
-Debswana Landscape Enhancement
-</h3>
-
-
-<p>
-Comprehensive landscaping, irrigation maintenance and environmental beautification services delivered to support one of Botswana's most important mining operations.
-</p>
-
-
-<ul>
-
-<li>Landscape Maintenance</li>
-
-<li>Irrigation Systems</li>
-
-<li>Turf Management</li>
-
-<li>Environmental Beautification</li>
-
-</ul>
-
-
-</div>
-
-
-</div>
-
-
-
-
-
-<div class="featured-project">
-
-
-<img src="images/ub.jpg"
-alt="University of Botswana Grounds">
-
-
-
-<div class="project-text">
-
-<h3>
-University of Botswana Grounds Maintenance
-</h3>
-
-
-<p>
-Professional grounds maintenance and landscaping services focused on preserving and enhancing the university environment.
-</p>
-
-
-<ul>
-
-<li>Lawn Care</li>
-
-<li>Campus Beautification</li>
-
-<li>Tree Maintenance</li>
-
-<li>Grounds Management</li>
-
-</ul>
-
-
-</div>
-
-
-</div>
-
-
-
-
-
-<div class="featured-project">
-
-
-<img src="images/bnsc.jpg"
-alt="Botswana National Sport Commission">
-
-
-<div class="project-text">
-
-
-<h3>
-Botswana National Sport Commission
-</h3>
-
-
-<p>
-Sports facility landscape maintenance and turf management services supporting high-quality sporting environments.
-</p>
-
-
-<ul>
-
-<li>Sports Turf Management</li>
-
-<li>Grounds Care</li>
-
-<li>Irrigation Maintenance</li>
-
-<li>Landscape Improvements</li>
-
-</ul>
-
-
-</div>
-
-
-</div>
-
-
-
-</section>
-
-
-
-
-
-<!-- STATS -->
-
-
-<section class="stats-section">
-
-
-<div class="grid-4">
-
-
-<div class="stat-box">
-
-<h2>
-250+
-</h2>
-
-<p>
-Projects Completed
-</p>
-
-</div>
-
-
-
-<div class="stat-box">
-
-<h2>
-200+
-</h2>
-
-<p>
-Satisfied Clients
-</p>
-
-</div>
-
-
-
-<div class="stat-box">
-
-<h2>
-25+
-</h2>
-
-<p>
-Years Experience
-</p>
-
-</div>
-
-
-
-<div class="stat-box">
-
-<h2>
-100%
-</h2>
-
-<p>
-Commitment To Quality
-</p>
-
-</div>
-
-
-
-</div>
-
-
-</section>
-
-
-
-
-
-<!-- CTA -->
-
-
-<section class="cta">
-
-
-<h2>
-Let's Build Something Exceptional
-</h2>
-
-
-<p>
-Whether it's a commercial development, educational institution, sports facility or corporate property, Landscape Solutions delivers professional landscaping services tailored to your needs.
-</p>
-
-
-
-<a href="contact.html" class="btn">
-Request A Meeting
-</a>
-
-
-</section>
-
-
-
-
-
-<footer>
-
-<h3>
-Landscape Solutions
-</h3>
-
-
-<p>
-Professional Landscaping & Irrigation Services
-</p>
-
-
-</footer>
-
-
-
-<script src="js/script.js"></script>
-
-
+    <div class="featured-project">
+      <img src="images/project2.jpg" alt="University of Botswana Grounds">
+      <div class="project-text">
+        <h3>University of Botswana Grounds Maintenance</h3>
+        <p>Professional grounds maintenance and landscaping services focused on preserving and enhancing the campus environment.</p>
+        <ul>
+          <li>Lawn Care</li>
+          <li>Campus Beautification</li>
+          <li>Tree Maintenance</li>
+          <li>Grounds Management</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="featured-project">
+      <img src="images/bnsc.jpg" alt="Botswana National Sport Commission">
+      <div class="project-text">
+        <h3>Botswana National Sport Commission</h3>
+        <p>Sports facility landscape maintenance and turf management services supporting high-quality sporting environments.</p>
+        <ul>
+          <li>Sports Turf Management</li>
+          <li>Grounds Care</li>
+          <li>Irrigation Maintenance</li>
+          <li>Landscape Improvements</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats-section">
+    <div class="container">
+      <div class="grid-4">
+        <div class="stat-box">
+          <h2>250+</h2>
+          <p>Projects Completed</p>
+        </div>
+        <div class="stat-box">
+          <h2>200+</h2>
+          <p>Satisfied Clients</p>
+        </div>
+        <div class="stat-box">
+          <h2>25+</h2>
+          <p>Years Experience</p>
+        </div>
+        <div class="stat-box">
+          <h2>100%</h2>
+          <p>Commitment To Quality</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <h2>Let's Build Something Exceptional</h2>
+    <p>Whether it's a commercial development, educational institution, sports facility, or corporate property, Landscape Solutions delivers professional landscaping services tailored to your needs.</p>
+    <a href="contact.html" class="btn">Request A Meeting</a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <h3>Landscape Solutions</h3>
+    <p>Professional Landscaping &amp; Irrigation Services</p>
+  </footer>
+
+  <script src="js/script.js"></script>
 </body>
-
 </html>
