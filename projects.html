@@ -19,7 +19,7 @@
     <div class="editorial-subnav">
         <a href="index.html">HOME</a>
         <a href="services.html">SERVICES</a>
-        <a href="projects.html" class="active">PROJECTS</a>
+        <a href="projects.html" class="active" aria-current="page">PROJECTS</a>
         <a href="equipments.html">EQUIPMENTS</a>
         <a href="about.html">ABOUT</a>
         <a href="contact.html">CONTACT</a>
@@ -27,7 +27,7 @@
 </nav>
 
 <!-- PAGE HERO -->
-<header class="page-hero projects-hero">
+<header class="page-hero projects-hero" style="background: linear-gradient(rgba(0,0,0,.62), rgba(0,0,0,.78)), url('images/project1.jpg') center/cover;">
     <div class="hero-content reveal">
         <h1>
             Our Projects
@@ -41,6 +41,8 @@
         </a>
     </div>
 </header>
+
+<main>
 
 <!-- FEATURED PROJECTS -->
 <section class="container reveal editorial-section">
@@ -213,6 +215,8 @@
 
 </section>
 
+</main>
+
 <!-- LIGHTBOX -->
 <div id="lightbox">
     <span id="closeLightbox">×</span>
@@ -220,7 +224,7 @@
 </div>
 
 <!-- BACK TO TOP -->
-<button id="backToTop" aria-label="Back to top">
+<button type="button" id="backToTop" aria-label="Back to top">
     ↑
 </button>
 
