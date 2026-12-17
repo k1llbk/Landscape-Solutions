@@ -236,6 +236,36 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 });
 </script>
+    <script>
+(() => {
+    const heroTarget = document.querySelector(".editorial-display");
+    if (!heroTarget) return;
 
+    let ticking = false;
+
+    const updateScrollZoom = () => {
+        const scrollY = window.scrollY || window.pageYOffset || 0;
+        const heroHeight = Math.max(window.innerHeight * 0.8, 500);
+
+        // Progress from 0 at top to 1 when scrolled past the hero
+        const rawProgress = Math.min(Math.max(scrollY / heroHeight, 0), 1);
+
+        // Smoothly zooms up to 1.35x in the first half, then settles back toward 1x
+        const zoomCurve = Math.sin(rawProgress * Math.PI);
+        const scale = 1 + zoomCurve * 0.35;
+
+        heroTarget.style.transform = `scale(${scale.toFixed(4)}) translate3d(0, 0, 0)`;
+        ticking = false;
+    };
+
+    window.addEventListener("scroll", () => {
+        if (!ticking) {
+            window.requestAnimationFrame(updateScrollZoom);
+            ticking = true;
+        }
+    }, { passive: true });
+
+    updateScrollZoom();
+})();
 </body>
 </html>
