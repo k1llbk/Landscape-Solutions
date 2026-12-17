@@ -789,3 +789,12 @@ footer{
 .editorial-page .cta p{
     color: var(--editorial-muted);
 }
+.editorial-page .hero.editorial-hero{
+    overflow: hidden;
+}
+
+.editorial-display{
+    transform-origin: center center;
+    will-change: transform;
+    transition: none;
+}
