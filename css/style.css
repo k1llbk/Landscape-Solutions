@@ -1552,3 +1552,89 @@ footer{
     }
 
 }
+/* =====================================
+   ROUND LOGO + NO WHITESPACE + HAMBURGER ON IPAD
+===================================== */
+
+/* 1. Round Logo */
+.navbar-logo{
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+    background: #ffffff;
+}
+
+/* 2. Remove white gap above hero */
+.hero,
+.page-hero{
+    margin-top: 0 !important;
+    padding-top: 110px;
+}
+
+/* Give navbar a clean solid/translucent look so text is always readable */
+.navbar{
+    background: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.dark-mode .navbar{
+    background: rgba(18, 18, 18, 0.92);
+}
+
+/* 3. Use foldable hamburger menu on iPad & phones (1024px and below) */
+@media (max-width: 1024px){
+
+    .navbar{
+        padding: 12px 5%;
+    }
+
+    .navbar-logo{
+        width: 40px;
+        height: 40px;
+    }
+
+    .logo-text{
+        font-size: 1.25rem;
+    }
+
+    .hamburger{
+        display: flex !important;
+    }
+
+    .nav-links{
+        position: fixed;
+        top: 64px;
+        left: 0;
+        width: 100%;
+        flex-direction: column;
+        gap: 0;
+        background: var(--light);
+        padding: 10px 0;
+        max-height: calc(100vh - 64px);
+        overflow-y: auto;
+        display: none;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    }
+
+    .nav-links.active{
+        display: flex !important;
+    }
+
+    .nav-links li{
+        width: 100%;
+        padding: 14px 5%;
+        border-bottom: 1px solid rgba(128, 128, 128, 0.2);
+    }
+
+    .nav-links a{
+        display: block;
+    }
+
+    .dark-mode .nav-links{
+        background: var(--dark-secondary);
+    }
+
+}
