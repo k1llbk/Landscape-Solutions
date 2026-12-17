@@ -1469,3 +1469,86 @@ body.dark-mode .step-card p{
     color: #e5e7eb !important;
     opacity: 1 !important;
 }
+/* =====================================
+   IPAD & TABLET VIEWPORT FIT FIX
+===================================== */
+
+html,
+body{
+    max-width: 100%;
+    overflow-x: clip;
+}
+
+.navbar,
+section,
+header,
+footer{
+    max-width: 100%;
+}
+
+/* iPad portrait & small tablets (768px - 1024px) */
+@media (max-width: 1024px){
+
+    .navbar{
+        padding: 14px 4%;
+        gap: 12px;
+    }
+
+    .logo-text{
+        font-size: 1.35rem;
+    }
+
+    .navbar-logo{
+        height: 38px;
+    }
+
+    .nav-links{
+        gap: 16px;
+    }
+
+    .nav-links a{
+        font-size: 0.92rem;
+    }
+
+    .services-grid,
+    .project-gallery,
+    .grid-2,
+    .grid-3{
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 1.25rem;
+    }
+
+    .grid-4,
+    .stats{
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 1.25rem;
+    }
+
+    .hero h1,
+    .page-hero h1{
+        font-size: 2.75rem;
+    }
+
+    section.container{
+        padding-top: 65px !important;
+        padding-bottom: 65px !important;
+    }
+
+}
+
+/* Portrait iPad & narrow tablets (768px - 834px) */
+@media (min-width: 768px) and (max-width: 834px){
+
+    .nav-links{
+        gap: 10px;
+    }
+
+    .nav-links a{
+        font-size: 0.85rem;
+    }
+
+    .logo-text{
+        font-size: 1.15rem;
+    }
+
+}
