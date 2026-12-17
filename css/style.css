@@ -1203,3 +1203,115 @@ h2{
     }
 
 }
+/* =====================================
+   GLOBAL MOBILE FIT & OVERFLOW FIX
+===================================== */
+
+html,
+body{
+    width:100%;
+    max-width:100%;
+    overflow-x:hidden;
+}
+
+img{
+    max-width:100%;
+    height:auto;
+    display:block;
+}
+
+.container{
+    width:min(1200px, 92%);
+    margin-inline:auto;
+}
+
+/* Keep navbar neatly inside phone viewport */
+@media (max-width: 768px){
+
+    .navbar{
+        padding:12px 4%;
+        gap:10px;
+    }
+
+    .logo-container{
+        min-width:0;
+        flex:1;
+    }
+
+    .logo-text{
+        font-size:1.1rem;
+        white-space:nowrap;
+        overflow:hidden;
+        text-overflow:ellipsis;
+    }
+
+    .navbar-logo{
+        height:34px;
+        flex-shrink:0;
+    }
+
+    .navbar-right{
+        gap:10px;
+        flex-shrink:0;
+    }
+
+    .btn#darkModeToggle{
+        padding:8px 12px;
+        font-size:0.95rem;
+    }
+
+    /* Force single-column grids so nothing overflows horizontally */
+    .services-grid,
+    .project-gallery,
+    .stats,
+    .grid-2,
+    .grid-3,
+    .grid-4{
+        grid-template-columns:1fr !important;
+        gap:1.25rem;
+    }
+
+    .hero,
+    .page-hero{
+        min-height:70vh;
+        height:auto;
+        margin-top:60px;
+        padding:80px 5% 50px;
+    }
+
+    .hero h1,
+    .page-hero h1{
+        font-size:2rem;
+        line-height:1.25;
+        margin-bottom:18px;
+    }
+
+    .hero p,
+    .page-hero p{
+        font-size:1rem;
+        margin-bottom:24px;
+    }
+
+    /* Tighten oversized inline section padding on mobile */
+    section.container{
+        padding-top:50px !important;
+        padding-bottom:50px !important;
+    }
+
+    .service-card,
+    .project-card,
+    .stat{
+        width:100%;
+    }
+}
+
+@media (max-width: 400px){
+    .logo-text{
+        font-size:0.95rem;
+    }
+
+    .hero h1,
+    .page-hero h1{
+        font-size:1.75rem;
+    }
+}
