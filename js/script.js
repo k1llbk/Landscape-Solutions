@@ -21,6 +21,7 @@ window.addEventListener("scroll", () => {
     }
 
 });
+
 /* =====================================
    HAMBURGER MENU
 ===================================== */
@@ -28,16 +29,41 @@ window.addEventListener("scroll", () => {
 const hamburger = document.getElementById("hamburger");
 const navLinks = document.querySelector(".nav-links");
 
+hamburger?.addEventListener("click", (e) => {
 
-hamburger?.addEventListener("click", () => {
+    e.stopPropagation();
 
     hamburger.classList.toggle("active");
 
-    navLinks.classList.toggle("active");
+    navLinks?.classList.toggle("active");
 
 });
 
-   /* =====================================
+navLinks?.querySelectorAll("a").forEach(link => {
+
+    link.addEventListener("click", () => {
+
+        hamburger?.classList.remove("active");
+
+        navLinks.classList.remove("active");
+
+    });
+
+});
+
+document.addEventListener("click", (e) => {
+
+    if(navLinks && hamburger && !navLinks.contains(e.target) && !hamburger.contains(e.target)){
+
+        hamburger.classList.remove("active");
+
+        navLinks.classList.remove("active");
+
+    }
+
+});
+
+/* =====================================
    SCROLL PROGRESS BAR
 ===================================== */
 
@@ -55,7 +81,7 @@ window.addEventListener("scroll", () => {
     document.documentElement.clientHeight;
 
     const scrolled =
-    (winScroll / height) * 100;
+    height > 0 ? (winScroll / height) * 100 : 0;
 
     progressBar.style.width =
     scrolled + "%";
@@ -74,7 +100,9 @@ window.addEventListener("scroll", () => {
     if(!backToTop) return;
 
     if(window.scrollY > 500){
-        backToTop.style.display = "block";
+        backToTop.style.display = "inline-flex";
+        backToTop.style.alignItems = "center";
+        backToTop.style.justifyContent = "center";
     }
     else{
         backToTop.style.display = "none";
@@ -100,16 +128,22 @@ document.querySelectorAll('a[href^="#"]')
 
     anchor.addEventListener("click", function(e){
 
-        e.preventDefault();
+        const href = this.getAttribute("href");
+
+        if(!href || href === "#") return;
 
         const target =
-        document.querySelector(
-            this.getAttribute("href")
-        );
+        document.querySelector(href);
 
-        target?.scrollIntoView({
-            behavior:"smooth"
-        });
+        if(target){
+
+            e.preventDefault();
+
+            target.scrollIntoView({
+                behavior:"smooth"
+            });
+
+        }
 
     });
 
@@ -130,6 +164,8 @@ new IntersectionObserver(entries => {
         if(entry.isIntersecting){
 
             entry.target.classList.add("active");
+
+            observer.unobserve(entry.target);
 
         }
 
@@ -159,8 +195,11 @@ new IntersectionObserver(entries => {
 
             const counter = entry.target;
 
-            const target =
-            +counter.dataset.target;
+            const rawTarget = counter.dataset.target || "0";
+
+            const target = +rawTarget;
+
+            const isDecimal = rawTarget.includes(".");
 
             let current = 0;
 
@@ -174,7 +213,7 @@ new IntersectionObserver(entries => {
                     current += increment;
 
                     counter.innerText =
-                    Math.floor(current);
+                    isDecimal ? current.toFixed(1) : Math.floor(current);
 
                     requestAnimationFrame(
                         updateCounter
@@ -211,11 +250,24 @@ counters.forEach(counter => {
 const darkToggle =
 document.getElementById("darkModeToggle");
 
+function syncThemeIcon(){
+
+    if(!darkToggle) return;
+
+    darkToggle.textContent =
+    document.body.classList.contains("dark-mode")
+    ? "☀️"
+    : "🌙";
+
+}
+
 if(localStorage.getItem("theme")==="dark"){
 
     document.body.classList.add("dark-mode");
 
 }
+
+syncThemeIcon();
 
 darkToggle?.addEventListener("click", () => {
 
@@ -227,6 +279,8 @@ darkToggle?.addEventListener("click", () => {
     : "light";
 
     localStorage.setItem("theme", theme);
+
+    syncThemeIcon();
 
 });
 
@@ -246,6 +300,10 @@ filterButtons.forEach(button => {
 
         const filter =
         button.dataset.filter;
+
+        filterButtons.forEach(btn => btn.classList.remove("active"));
+
+        button.classList.add("active");
 
         projectCards.forEach(card => {
 
@@ -289,7 +347,7 @@ images.forEach(image => {
 
     image.addEventListener("click", () => {
 
-        if(!lightbox) return;
+        if(!lightbox || !lightboxImg) return;
 
         lightbox.style.display = "flex";
 
@@ -301,7 +359,7 @@ images.forEach(image => {
 
 closeLightbox?.addEventListener("click", () => {
 
-    lightbox.style.display = "none";
+    if(lightbox) lightbox.style.display = "none";
 
 });
 
@@ -454,6 +512,13 @@ fields.forEach(field => {
 
 });
 
+if(counter && messageField){
+
+    counter.innerText =
+    messageField.value.length;
+
+}
+
 /* =====================================
    CHARACTER COUNTER
 ===================================== */
@@ -534,6 +599,8 @@ function setSuccess(field){
 
 function validateName(){
 
+    if(!nameField) return true;
+
     if(nameField.value.trim().length < 3){
 
         setError(
@@ -552,6 +619,8 @@ function validateName(){
 }
 
 function validateEmail(){
+
+    if(!emailField) return true;
 
     const regex =
     /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -579,6 +648,8 @@ function validateEmail(){
 
 function validatePhone(){
 
+    if(!phoneField) return true;
+
     if(
         phoneField.value.length !== 8
     ){
@@ -600,6 +671,8 @@ function validatePhone(){
 
 function validateSubject(){
 
+    if(!subjectField) return true;
+
     if(subjectField.value.trim()===""){
 
         setError(
@@ -618,6 +691,8 @@ function validateSubject(){
 }
 
 function validateMessage(){
+
+    if(!messageField) return true;
 
     if(messageField.value.length < 20){
 
@@ -712,17 +787,25 @@ e => {
     const button =
     form.querySelector("button");
 
-    button.innerHTML =
-    '<span class="spinner"></span>';
+    if(button){
 
-    button.disabled = true;
+        button.innerHTML =
+        '<span class="spinner"></span>';
+
+        button.disabled = true;
+
+    }
 
     setTimeout(() => {
 
-        button.innerHTML =
-        "Send Message";
+        if(button){
 
-        button.disabled = false;
+            button.innerHTML =
+            "Send Message";
+
+            button.disabled = false;
+
+        }
 
         form.innerHTML = `
         <div class="success-message">
@@ -735,51 +818,17 @@ e => {
         </div>
         `;
 
-        localStorage.clear();
+        fields.forEach(field => {
+
+            if(field){
+
+                localStorage.removeItem(field.id);
+
+            }
+
+        });
 
     },2500);
-
-});
-
-/* =====================================
-   SERVICE ESTIMATOR
-===================================== */
-
-const estimatorBtn =
-document.getElementById(
-"calculateEstimate"
-);
-
-estimatorBtn?.addEventListener(
-"click",
-() => {
-
-    let total = 0;
-
-    document
-    .querySelectorAll(
-    ".service-option:checked"
-    )
-    .forEach(item => {
-
-        total += Number(
-        item.dataset.price
-        );
-
-    });
-
-    const result =
-    document.getElementById(
-    "estimateResult"
-    );
-
-    if(result){
-
-        result.innerHTML =
-        "Estimated Cost: P " +
-        total.toLocaleString();
-
-    }
 
 });
 
