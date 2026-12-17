@@ -3,17 +3,21 @@
 
 <head>
 
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Contact Us | Landscape Solutions</title>
+    <title>Contact Us | Landscape Solutions</title>
 
-<link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style.css">
 
 </head>
 
 <body>
 
+<!-- SCROLL PROGRESS BAR -->
+<div id="progressBar"></div>
+
+<!-- NAVBAR -->
 <nav class="navbar">
 
     <div class="logo-container">
@@ -28,7 +32,6 @@
 
     </div>
 
-
     <ul class="nav-links">
 
         <li><a href="index.html">Home</a></li>
@@ -39,21 +42,19 @@
 
         <li><a href="about.html">About</a></li>
 
-        <li><a href="contact.html">Contact</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
 
-        <li><a href="equipments.html">Equipments</a></li>
+        <li><a href="equipments.html">Equipment</a></li>
 
     </ul>
 
-
     <div class="navbar-right">
 
-        <button id="darkModeToggle" class="btn">
+        <button id="darkModeToggle" class="btn" aria-label="Toggle dark mode">
             🌙
         </button>
 
-
-        <div class="hamburger" id="hamburger">
+        <div class="hamburger" id="hamburger" aria-label="Toggle menu">
 
             <span></span>
 
@@ -65,212 +66,219 @@
 
     </div>
 
-
 </nav>
 
+<!-- FLOATING WHATSAPP BUTTON -->
 <a href="https://wa.me/26775551769?text=Hello%20Landscape%20Solutions,%20I%20would%20like%20to%20request%20a%20quotation."
    class="whatsapp-btn"
-   target="_blank" style="position:fixed; bottom:25px; right:25px; width:70px; height:70px; background:#25D366; border-radius:50%; display:flex; justify-content:center; align-items:center; text-decoration:none; box-shadow:0 10px 25px rgba(0,0,0,.25); z-index:9999; transition:.3s;">
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Chat on WhatsApp"
+   style="position:fixed; bottom:25px; right:25px; width:60px; height:60px; background:#25D366; border-radius:50%; display:flex; justify-content:center; align-items:center; text-decoration:none; box-shadow:0 10px 25px rgba(0,0,0,.25); z-index:9998; transition:.3s;">
 
-    <span style="font-size:2rem; color:white;">💬</span>
+    <span style="font-size:1.75rem; color:white;">💬</span>
 
 </a>
 
-<section class="page-hero" style="background: linear-gradient(rgba(0,0,0,.65), rgba(0,0,0,.65)), url('images/contact-banner.jpg');">
+<!-- HERO -->
+<section class="page-hero" style="background: linear-gradient(rgba(0,0,0,.65), rgba(0,0,0,.65)), url('images/contact-banner.jpg') center/cover;">
 
-<h1>Contact Us</h1>
+    <div class="hero-content reveal">
 
-<p>
-Let's Discuss Your Next Landscaping Project
-</p>
+        <h1>Contact Us</h1>
 
-</section>
+        <p>
+            Let's Discuss Your Next Landscaping Project
+        </p>
 
-<section class="container" style="padding:100px 0;">
-
-<div style="display:grid; grid-template-columns:1fr 1fr; gap:50px; max-width:1400px; margin:auto;">
-
-<div style="background:white; padding:50px; border-radius:20px; box-shadow:var(--shadow);">
-
-<h2>Get In Touch</h2>
-
-<div style="margin-bottom:30px;">
-
-<h3 style="margin-bottom:10px; color:var(--primary);">📍 Address</h3>
-
-<p>
-Gaborone, Botswana
-</p>
-
-</div>
-
-<div style="margin-bottom:30px;">
-
-<h3 style="margin-bottom:10px; color:var(--primary);">📞 Phone</h3>
-
-<p>
-+267 75 551 769
-</p>
-
-</div>
-
-<div style="margin-bottom:30px;">
-
-<h3 style="margin-bottom:10px; color:var(--primary);">✉ Email</h3>
-
-<p>
-info@landscapesolutions.co.bw
-</p>
-
-</div>
-
-<div style="margin-bottom:30px;">
-
-<h3 style="margin-bottom:10px; color:var(--primary);">🕒 Working Hours</h3>
-
-<p>
-Monday - Friday
-<br>
-07:30 AM - 05:00 PM
-</p>
-
-</div>
-
-</div>
-
-<div style="background:white; padding:50px; border-radius:20px; box-shadow:var(--shadow);">
-
-<h2>Request A Quote</h2>
-
-<form id="contactForm">
-
-<div class="form-group">
-
-<input
-type="text"
-id="name"
-placeholder="Full Name"
-required>
-
-<div id="nameError"></div>
-
-</div>
-
-<div class="form-group">
-
-<input
-type="email"
-id="email"
-placeholder="Email Address"
-required>
-
-<div id="emailError"></div>
-
-</div>
-
-<div class="form-group">
-
-<input
-type="tel"
-id="phone"
-placeholder="Phone Number"
-required>
-
-<div id="phoneError"></div>
-
-</div>
-
-<div class="form-group">
-
-<input
-type="text"
-id="subject"
-placeholder="Subject"
-required>
-
-<div id="subjectError"></div>
-
-</div>
-
-<div class="form-group">
-
-<textarea
-id="message"
-rows="6"
-placeholder="Tell us about your project..."
-required></textarea>
-
-<div id="messageError"></div>
-
-</div>
-
-<p>
-
-Characters:
-<span id="charCount">0</span>
-
-</p>
-
-<br>
-
-<button type="submit" class="btn" style="width:100%;">
-
-Send Message
-
-</button>
-
-</form>
-
-</div>
-
-</div>
+    </div>
 
 </section>
 
-<section style="padding:0 8% 100px;">
+<!-- CONTACT & QUOTE SECTION -->
+<section class="container reveal" style="padding:80px 0;">
 
-<div style="overflow:hidden; border-radius:20px; box-shadow:var(--shadow);">
+    <div class="contact-layout" style="display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:32px; max-width:1400px; margin:auto;">
 
-<iframe
-src="https://maps.google.com/maps?q=Gaborone&t=&z=13&ie=UTF8&iwloc=&output=embed"
-width="100%"
-height="450"
-style="border:0;"
-allowfullscreen=""
-loading="lazy">
-</iframe>
+        <div class="contact-card">
 
-</div>
+            <h2>Get In Touch</h2>
+
+            <div style="margin-bottom:24px;">
+
+                <h3 style="margin-bottom:8px;">📍 Address</h3>
+
+                <p>
+                    Gaborone, Botswana
+                </p>
+
+            </div>
+
+            <div style="margin-bottom:24px;">
+
+                <h3 style="margin-bottom:8px;">📞 Phone</h3>
+
+                <p>
+                    +267 75 551 769
+                </p>
+
+            </div>
+
+            <div style="margin-bottom:24px;">
+
+                <h3 style="margin-bottom:8px;">✉ Email</h3>
+
+                <p>
+                    info@landscapesolutions.co.bw
+                </p>
+
+            </div>
+
+            <div>
+
+                <h3 style="margin-bottom:8px;">🕒 Working Hours</h3>
+
+                <p>
+                    Monday - Friday
+                    <br>
+                    07:30 AM - 05:00 PM
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="contact-card">
+
+            <h2>Request A Quote</h2>
+
+            <form id="contactForm" novalidate>
+
+                <div class="form-group">
+
+                    <input type="text"
+                           id="name"
+                           placeholder="Full Name"
+                           required>
+
+                    <div id="nameError" class="error-message"></div>
+
+                </div>
+
+                <div class="form-group">
+
+                    <input type="email"
+                           id="email"
+                           placeholder="Email Address"
+                           required>
+
+                    <div id="emailError" class="error-message"></div>
+
+                </div>
+
+                <div class="form-group">
+
+                    <input type="tel"
+                           id="phone"
+                           placeholder="Phone Number (8 digits, e.g. 75551769)"
+                           required>
+
+                    <div id="phoneError" class="error-message"></div>
+
+                </div>
+
+                <div class="form-group">
+
+                    <input type="text"
+                           id="subject"
+                           placeholder="Subject"
+                           required>
+
+                    <div id="subjectError" class="error-message"></div>
+
+                </div>
+
+                <div class="form-group">
+
+                    <textarea id="message"
+                              rows="6"
+                              placeholder="Tell us about your project..."
+                              required></textarea>
+
+                    <div id="messageError" class="error-message"></div>
+
+                </div>
+
+                <p style="margin-bottom:16px;">
+
+                    Characters:
+                    <span id="charCount">0</span>
+
+                </p>
+
+                <button type="submit" class="btn" style="width:100%;">
+
+                    Send Message
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
 
 </section>
 
+<!-- MAP -->
+<section class="reveal" style="padding:0 5% 80px;">
+
+    <div style="overflow:hidden; border-radius:20px; box-shadow:var(--shadow);">
+
+        <iframe src="https://maps.google.com/maps?q=Gaborone&t=&z=13&ie=UTF8&iwloc=&output=embed"
+                width="100%"
+                height="420"
+                style="border:0; display:block;"
+                allowfullscreen=""
+                loading="lazy">
+        </iframe>
+
+    </div>
+
+</section>
+
+<!-- CTA -->
 <section class="cta">
 
-<h2>
-Ready To Transform Your Outdoor Space?
-</h2>
+    <h2>
+        Ready To Transform Your Outdoor Space?
+    </h2>
 
-<p>
+    <p>
+        Contact Landscape Solutions today for a free consultation and quotation.
+    </p>
 
-Contact Landscape Solutions today for a free consultation and quotation.
+    <a href="tel:+26775551769" class="btn">
 
-</p>
+        Call Us Today
 
-<a href="tel:+26775551769" class="btn">
-
-Call Us Today
-
-</a>
+    </a>
 
 </section>
 
+<!-- BACK TO TOP -->
+<button id="backToTop" aria-label="Back to top">
+    ↑
+</button>
+
+<!-- FOOTER -->
 <footer>
 
-<h3>Landscape Solutions</h3>
+    <h3>Landscape Solutions</h3>
 
-<p>
-Professional Landscaping & Irrigation Services
-</p>
+    <p>
+        Professional Landscaping &amp; Irrigation Services
+    </p>
 
 </footer>
 
