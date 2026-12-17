@@ -685,3 +685,107 @@ footer{
         justify-content: flex-start;
     }
 }
+/* =====================================
+   EDITORIAL STYLING FOR INNER PAGES
+===================================== */
+
+.editorial-page .page-hero{
+    background-color: var(--editorial-bg);
+    color: var(--editorial-text);
+    border-bottom: 1px solid var(--editorial-line);
+    padding: 110px 5% 64px;
+    min-height: 48vh;
+}
+
+.editorial-page .page-hero h1{
+    color: var(--editorial-text);
+    font-size: clamp(2.4rem, 6vw, 4.5rem);
+    font-weight: 700;
+    letter-spacing: -0.03em;
+    line-height: 1.05;
+    margin-bottom: 14px;
+}
+
+.editorial-page .page-hero p{
+    color: var(--editorial-muted);
+    max-width: 680px;
+}
+
+.editorial-page h3,
+.editorial-page h4,
+.editorial-page strong{
+    color: var(--editorial-text);
+}
+
+.editorial-page p,
+.editorial-page li,
+.editorial-page label{
+    color: var(--editorial-muted);
+}
+
+.editorial-page .service-card,
+.editorial-page .project-card,
+.editorial-page .testimonial,
+.editorial-page .contact-card,
+.editorial-page .process-step,
+.editorial-page .step-card,
+.editorial-page .client-card,
+.editorial-page .featured-project,
+.editorial-page .stat-box{
+    background: var(--editorial-surface);
+    color: var(--editorial-text);
+    border: 1px solid var(--editorial-line);
+    box-shadow: none;
+    border-radius: 12px;
+}
+
+.editorial-page .service-card ul li{
+    color: var(--editorial-text);
+}
+
+.editorial-page .btn{
+    background: transparent;
+    color: var(--editorial-text);
+    border: 1px solid rgba(232, 226, 218, 0.38);
+}
+
+.editorial-page .btn:hover{
+    background: var(--editorial-text);
+    color: #000000;
+    border-color: var(--editorial-text);
+}
+
+.editorial-page input,
+.editorial-page textarea,
+.editorial-page select{
+    background: var(--editorial-surface);
+    color: var(--editorial-text);
+    border: 1px solid rgba(232, 226, 218, 0.25);
+    border-radius: 10px;
+}
+
+.editorial-page input:focus,
+.editorial-page textarea:focus,
+.editorial-page select:focus{
+    border-color: var(--accent);
+}
+
+.editorial-page input::placeholder,
+.editorial-page textarea::placeholder{
+    color: rgba(232, 226, 218, 0.45);
+}
+
+.editorial-page .cta{
+    background: var(--editorial-bg);
+    color: var(--editorial-text);
+    border-top: 1px solid var(--editorial-line);
+    border-bottom: 1px solid var(--editorial-line);
+}
+
+.editorial-page .cta h2{
+    color: var(--editorial-text);
+}
+
+.editorial-page .cta p{
+    color: var(--editorial-muted);
+}
