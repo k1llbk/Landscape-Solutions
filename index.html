@@ -4,15 +4,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Landscape Solutions | Transforming Outdoor Spaces</title>
-
-<link rel="stylesheet" href="css/style.css">
-
-
+    <title>Landscape Solutions | Transforming Outdoor Spaces</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
+
 <!-- SCROLL PROGRESS BAR -->
 <div id="progressBar"></div>
 
@@ -20,155 +17,104 @@
 <nav class="navbar">
 
     <div class="logo-container">
-
         <img src="images/logo.png"
              alt="Landscape Solutions Logo"
              class="navbar-logo">
-
         <a href="index.html" class="logo-text">
             Landscape Solutions
         </a>
-
     </div>
-
 
     <ul class="nav-links">
-
-        <li><a href="index.html">Home</a></li>
-
+        <li><a href="index.html" class="active">Home</a></li>
         <li><a href="services.html">Services</a></li>
-
         <li><a href="projects.html">Projects</a></li>
-
         <li><a href="about.html">About</a></li>
-
         <li><a href="contact.html">Contact</a></li>
-
         <li><a href="equipments.html">Equipments</a></li>
-
     </ul>
 
-
     <div class="navbar-right">
-
-        <button id="darkModeToggle" class="btn">
+        <button id="darkModeToggle" class="btn" aria-label="Toggle dark mode">
             🌙
         </button>
-
-
-        <div class="hamburger" id="hamburger">
-
+        <div class="hamburger" id="hamburger" aria-label="Toggle menu">
             <span></span>
-
             <span></span>
-
             <span></span>
-
         </div>
-
     </div>
-
 
 </nav>
-<!-- HERO -->
 
-<section class="hero">
-
-    <div class="hero-content reveal">
-
-        <h1>
-            Transforming Outdoor Spaces Across Botswana
+<!-- EDITORIAL HERO -->
+<section class="hero editorial-hero">
+    <div class="editorial-hero-inner">
+        <h1 class="editorial-display">
+            Landscape
         </h1>
-
-        <p>
-            Professional landscaping, irrigation,
-            garden maintenance and commercial
-            grounds management solutions.
-        </p>
-
-        <a href="contact.html" class="btn">
-            Request A Quote
-        </a>
-
     </div>
-
 </section>
 
-<!-- ABOUT -->
+<!-- COORDINATES & QUICK NAV STRIP -->
+<div class="editorial-strip">
+    <div class="editorial-coords">24.6282° S, 25.9231° E — GABORONE</div>
+    <div class="editorial-subnav">
+        <a href="#services">SERVICES</a>
+        <a href="#projects">PROJECTS</a>
+        <a href="equipments.html">EQUIPMENTS</a>
+        <a href="about.html">ABOUT</a>
+        <a href="contact.html">CONTACT</a>
+    </div>
+</div>
 
-<section class="container reveal" style="padding:100px 0;">
-
-    <h2>Who We Are</h2>
-
-    <p>
-        Landscape Solutions is a leading
-        landscaping company specializing in
-        landscape design, irrigation systems,
-        turf management, garden maintenance
-        and large-scale commercial projects.
-    </p>
-
+<!-- STATEMENT / WHO WE ARE -->
+<section class="editorial-statement reveal">
+    <div class="editorial-statement-inner">
+        <p class="editorial-eyebrow">—</p>
+        <h2>
+            Transforming outdoor<br>spaces across Botswana.
+        </h2>
+        <p class="editorial-lead">
+            Landscape Solutions specializes in landscape design, automated
+            irrigation systems, turf management, garden maintenance, and
+            large-scale commercial grounds management.
+        </p>
+        <a href="contact.html" class="editorial-outline-btn">
+            Request A Quote
+        </a>
+    </div>
 </section>
 
 <!-- STATS -->
-
 <section class="stats container reveal">
 
     <div class="stat">
-
-        <h2 class="counter" data-target="300">
-            0
-        </h2>
-
-        <p>
-            Projects Completed
-        </p>
-
+        <h2 class="counter" data-target="300">0</h2>
+        <p>Projects Completed</p>
     </div>
 
     <div class="stat">
-
-        <h2 class="counter" data-target="26">
-            0
-        </h2>
-
-        <p>
-            Years Experience
-        </p>
-
+        <h2 class="counter" data-target="26">0</h2>
+        <p>Years Experience</p>
     </div>
 
     <div class="stat">
-
-        <h2 class="counter" data-target="150">
-            0
-        </h2>
-
-        <p>
-            Happy Clients
-        </p>
-
+        <h2 class="counter" data-target="150">0</h2>
+        <p>Happy Clients</p>
     </div>
 
     <div class="stat">
-
-        <h2 class="counter" data-target="99.5">
-            0
-        </h2>
-
-        <p>
-            Client Satisfaction %
-        </p>
-
+        <h2 class="counter" data-target="99.5">0</h2>
+        <p>Client Satisfaction %</p>
     </div>
 
 </section>
 
 <!-- SERVICES -->
+<section id="services" class="container reveal" style="padding:100px 0;">
 
-<section class="container reveal" style="padding:100px 0;">
-
-    <h2 style="text-align:center;">
+    <h2 class="section-title">
         Our Services
     </h2>
 
@@ -199,79 +145,42 @@
 </section>
 
 <!-- PROJECTS -->
+<section id="projects" class="container reveal" style="padding-bottom:100px;">
 
-<section class="container reveal" style="padding-bottom:100px;">
-
-    <h2 style="text-align:center;">
+    <h2 class="section-title">
         Featured Projects
     </h2>
 
     <div class="project-gallery">
 
-        <div class="project-card"
-             data-category="residential">
-
+        <div class="project-card" data-category="residential">
             <img src="images/project1.jpg"
-                 alt="Project"
+                 alt="Residential Landscape Upgrade"
                  class="lightbox-image">
-
             <div class="project-content">
-
-                <h3>
-                    Residential Landscape Upgrade
-                </h3>
-
-                <p>
-                    Premium residential landscaping
-                    project in Gaborone.
-                </p>
-
+                <h3>Residential Landscape Upgrade</h3>
+                <p>Premium residential landscaping project in Gaborone.</p>
             </div>
-
         </div>
 
-        <div class="project-card"
-             data-category="commercial">
-
+        <div class="project-card" data-category="commercial">
             <img src="images/project2.jpg"
-                 alt="Project"
+                 alt="Corporate Grounds Enhancement"
                  class="lightbox-image">
-
             <div class="project-content">
-
-                <h3>
-                    Corporate Grounds Enhancement
-                </h3>
-
-                <p>
-                    Commercial landscaping and
-                    maintenance project.
-                </p>
-
+                <h3>Corporate Grounds Enhancement</h3>
+                <p>Commercial landscaping and maintenance project.</p>
             </div>
-
         </div>
 
-        <div class="project-card"
-             data-category="golf">
-
+        <div class="project-card" data-category="golf">
             <img src="images/project3.jpg"
-                 alt="Project"
+                 alt="Golf Course Management"
                  class="lightbox-image">
-
             <div class="project-content">
-
-                <h3>
-                    Golf Course Management
-                </h3>
-
-                <p>
-                    Turf maintenance and irrigation
-                    optimization.
-                </p>
-
+                <h3>Golf Course Management</h3>
+                <p>Turf maintenance and irrigation optimization.</p>
             </div>
-
         </div>
 
     </div>
@@ -279,43 +188,30 @@
 </section>
 
 <!-- TESTIMONIALS -->
-
 <section class="container reveal" style="padding-bottom:100px;">
 
-    <h2 style="text-align:center;">
+    <h2 class="section-title">
         Client Testimonials
     </h2>
 
     <div class="testimonial">
-
         <p>
-            "Landscape Solutions transformed
-            our property into one of the most
+            "Landscape Solutions transformed our property into one of the most
             beautiful gardens in the area."
         </p>
-
-        <strong>
-            Residential Client
-        </strong>
-
+        <strong>Residential Client</strong>
     </div>
 
     <div class="testimonial">
-
         <p>
-            "Professional, reliable and
-            highly skilled team."
+            "Professional, reliable and highly skilled team."
         </p>
-
-        <strong>
-            Commercial Client
-        </strong>
-
+        <strong>Commercial Client</strong>
     </div>
 
 </section>
-<!-- LIGHTBOX -->
 
+<!-- LIGHTBOX -->
 <div id="lightbox"
      style="display:none;
             position:fixed;
@@ -335,32 +231,28 @@
                  font-size:40px;
                  color:white;
                  cursor:pointer;">
-
         ×
-
     </span>
 
     <img id="lightboxImg"
          style="max-width:90%;
-                max-height:90%;">
+                max-height:90%;"
+         alt="Project preview">
 
 </div>
 
 <!-- BACK TO TOP -->
-
-<button id="backToTop">
+<button id="backToTop" aria-label="Back to top">
     ↑
 </button>
 
 <!-- FOOTER -->
-
 <footer style="text-align:center;padding:50px;">
 
     <h3>Landscape Solutions</h3>
 
     <p>
-        Professional Landscaping &
-        Irrigation Services
+        Professional Landscaping &amp; Irrigation Services
     </p>
 
 </footer>
