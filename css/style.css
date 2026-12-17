@@ -1425,3 +1425,47 @@ html.dark-mode .stat p,
     opacity: 1 !important;
     visibility: visible !important;
 }
+/* =====================================
+   PROCESS / STEP CARDS LIGHT & DARK FIX
+===================================== */
+
+section .grid-3 > div,
+section .grid-4 > div,
+section .services-grid > div,
+.process-step,
+.step-card{
+    background: var(--light);
+    color: var(--text);
+}
+
+body.dark-mode section .grid-3 > div,
+body.dark-mode section .grid-4 > div,
+body.dark-mode section .services-grid > div,
+body.dark-mode .process-step,
+body.dark-mode .step-card,
+html.dark-mode section .grid-3 > div,
+html.dark-mode section .grid-4 > div,
+html.dark-mode section .services-grid > div,
+html.dark-mode .process-step,
+html.dark-mode .step-card{
+    background: #1e1e1e !important;
+    color: #f3f4f6 !important;
+    border: 1px solid #2e2e2e;
+}
+
+body.dark-mode section .grid-3 > div h3,
+body.dark-mode section .grid-3 > div h4,
+body.dark-mode section .grid-4 > div h3,
+body.dark-mode section .grid-4 > div h4,
+body.dark-mode .process-step h3,
+body.dark-mode .step-card h3{
+    color: #81C784 !important;
+}
+
+body.dark-mode section .grid-3 > div p,
+body.dark-mode section .grid-4 > div p,
+body.dark-mode .process-step p,
+body.dark-mode .step-card p{
+    color: #e5e7eb !important;
+    opacity: 1 !important;
+}
