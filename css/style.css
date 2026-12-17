@@ -1638,3 +1638,52 @@ footer{
     }
 
 }
+/* =====================================
+   CONTACT PAGE & PHONE STACKING FIX
+===================================== */
+
+/* Prevent any flex/grid child from forcing horizontal scroll */
+section,
+.container,
+.grid-2,
+.grid-3,
+.grid-4,
+.contact-wrapper,
+.contact-grid,
+.contact-form,
+.form-group,
+.card{
+    min-width: 0;
+    max-width: 100%;
+}
+
+/* Stack Get In Touch & Request A Quote cleanly on phones & iPads */
+@media (max-width: 900px){
+
+    .grid-2,
+    .contact-wrapper,
+    .contact-grid,
+    section > .container > div[style*="grid"],
+    section > div[style*="grid"],
+    section > div[style*="flex"]{
+        display: grid !important;
+        grid-template-columns: minmax(0, 1fr) !important;
+        gap: 1.5rem !important;
+        width: 100% !important;
+    }
+
+    .contact-form,
+    form{
+        width: 100% !important;
+        max-width: 100% !important;
+    }
+
+    input,
+    textarea,
+    select{
+        width: 100% !important;
+        max-width: 100% !important;
+        box-sizing: border-box !important;
+    }
+
+}
