@@ -1397,3 +1397,31 @@ body.dark-mode{
         border-bottom-color:#2c2c2c;
     }
 }
+/* =====================================
+   FORCE DARK MODE ON STAT BOXES
+===================================== */
+
+body.dark-mode .stat,
+html.dark-mode .stat,
+.dark-mode .stat{
+    background: #1e1e1e !important;
+    color: #f3f4f6 !important;
+    border: 1px solid #2e2e2e;
+}
+
+body.dark-mode .stat h2,
+body.dark-mode .stat .counter,
+html.dark-mode .stat h2,
+html.dark-mode .stat .counter,
+.dark-mode .stat h2,
+.dark-mode .stat .counter{
+    color: #81C784 !important;
+}
+
+body.dark-mode .stat p,
+html.dark-mode .stat p,
+.dark-mode .stat p{
+    color: #e5e7eb !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+}
